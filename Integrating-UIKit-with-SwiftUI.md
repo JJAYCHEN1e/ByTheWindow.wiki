@@ -3,7 +3,7 @@ Everything in `SwiftUI` is driven by state update. As we follow the [official tu
 ```swift
 DispatchQueue.main.async {
     self.anyClosureState = {
-        canvasView.drawing = PKDrawing()
+        // the real jobs
     }
 }
 ```
